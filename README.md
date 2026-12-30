@@ -1,4 +1,17 @@
 <p align="center">
+<b>English</b> ·
+<a href="assets/readme/de/README.md">Deutsch</a> ·
+<a href="assets/readme/es/README.md">Español</a> ·
+<a href="assets/readme/fr/README.md">Français</a> ·
+<a href="assets/readme/id/README.md">Bahasa&nbsp;Indonesia</a> ·
+<a href="assets/readme/ja/README.md">日本語</a> ·
+<a href="assets/readme/ko/README.md">한국어</a> ·
+<a href="assets/readme/pt-BR/README.md">Português</a> ·
+<a href="assets/readme/ru/README.md">Русский</a> ·
+<a href="assets/readme/zh-CN/README.md">简体中文</a>
+</p>
+
+<p align="center">
 <a href="https://desktop.mornye.com"><picture>
   <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/readme/deskhero-dark.webp">
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/deskhero-phone-dark.webp">
